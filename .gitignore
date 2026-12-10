@@ -1,0 +1,49 @@
+# Generated / large artifacts
+downloads/
+transcripts/
+clips/
+
+# Bundled fonts are auto-downloaded on first run
+assets/fonts/*.ttf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Model cache (faster-whisper / huggingface)
+*.bin
+.cache/
+
+# Runtime logs
+*.log
+
+# Installed by ClipForge.bat / packaging\run.ps1 (portable runtime, never commit)
+/python/
+/ffmpeg/
+/models/
+.deps_ok
+
+# Speaker model is auto-downloaded from Hugging Face (app/voices.py). The small
+# face-detection model in assets/models/ IS committed: auto-reframe needs it.
+assets/models/voxceleb_resnet34_LM.onnx
+
+# Frontend tooling
+web/node_modules/
+
+# Music: bring your own royalty-free tracks
+assets/music/*
+!assets/music/.gitkeep
+
+# Test / editor
+.pytest_cache/
+.claude/
+
+# Built launcher
+launcher/dist/
+
+# TikTok app credentials + account tokens — local secrets, never commit
+config/
+live/

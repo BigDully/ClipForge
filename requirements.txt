@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic>=2
+yt-dlp
+faster-whisper
+requests
+indic-transliteration
+imageio-ffmpeg
+opencv-python-headless
+streamlink
+websockets
+numpy
